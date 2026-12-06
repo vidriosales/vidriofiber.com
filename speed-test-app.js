@@ -141,6 +141,8 @@
   const st = new Speedtest();
   st.setParameter("mpot", true);
   st.setParameter("telemetry_level", 0);
+  // Clouvider public backends return 413 for the default 20 MB chunks.
+  st.setParameter("xhr_ul_blob_megabytes", 4);
 
   st.onupdate = function (data) {
     last.dl = data.dlStatus;
