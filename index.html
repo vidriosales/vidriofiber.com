@@ -7,19 +7,19 @@
 <header class="nav"><div class="wrap nav__in">
 <a href="#top" aria-label="Vidrio home"><img class="logo" src="assets/logo-wide.jpg" alt="Vidrio" width="73" height="30"></a>
 <button class="nav-toggle" aria-label="Menu" aria-expanded="false" onclick="var l=document.getElementById('nl');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button>
-<nav class="nav__links" id="nl"><a href="#services">Fiber</a><a href="#brands">Brands</a><a href="#about">About</a><a href="#contact">Contact</a><a class="btn btn--dark btn--sm" href="#contact">Get in touch <span class="arw">→</span></a></nav>
+<nav class="nav__links" id="nl"><a href="#services">Fiber</a><a href="#brands">Brands</a><a href="#about">About</a><a href="#speed">Speed test</a><a href="#contact">Contact</a><a class="btn btn--dark btn--sm" href="#contact">Get in touch <span class="arw">→</span></a></nav>
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="wrap">
 <span class="pill"><i></i>Vidrio Fiber</span>
 <h1 class="hero__title"><span class="hero__fill">Fiber internet,</span><span class="hero__outline">from Vidrio.</span></h1>
 <p class="lede">Vidrio helps homes and businesses get set up with fiber internet from brands people already know — with a Vidrio team member to talk it through.</p>
-<div class="btn-row"><a class="btn btn--white" href="#contact">Get in touch <span class="arw">→</span></a><a class="btn btn--glass" href="https://vidriosales.com/">Visit vidriosales.com</a></div>
+<div class="btn-row"><a class="btn btn--white" href="#contact">Get in touch <span class="arw">→</span></a></div>
 </div></section>
 
 <section class="section" id="services"><div class="wrap">
 <p class="eyebrow">Fiber internet</p><h2 class="h2">Fiber internet, from people who sell it every day.</h2><p class="sub">Vidrio sells fiber internet from Brightspeed and Fidium, and also internet from Optimum and AT&amp;T, so we can talk through what’s available where you live.</p>
-<div class="grid"><div class="card"><span class="num">01</span><h3>What fiber is</h3><p>Fiber internet uses a fiber-optic line to bring internet service to your home. A Vidrio rep can talk you through what’s available at your address.</p></div><div class="card"><span class="num">02</span><h3>Check what’s available</h3><p>Which providers are available depends on your address. Email the Vidrio team at info@vidriosales.com, or talk to a rep at your door, and we’ll help you find out what’s offered where you live.</p></div><div class="card"><span class="num">03</span><h3>Add TV and wireless</h3><p>Add DIRECTV or AT&amp;T wireless to your home internet, so everything is set up in one conversation.</p></div></div>
+<div class="grid"><div class="card"><span class="num">01</span><h3>What fiber is</h3><p>Fiber internet uses a fiber-optic line to bring internet service to your home. A Vidrio rep can talk you through what’s available at your address.</p></div><div class="card"><span class="num">02</span><h3>Check what’s available</h3><p>Which providers are available depends on your address. Talk to a Vidrio rep at your door, and we’ll help you find out what’s offered where you live.</p></div><div class="card"><span class="num">03</span><h3>Add TV and wireless</h3><p>Add DIRECTV or AT&amp;T wireless to your home internet, so everything is set up in one conversation.</p></div></div>
 </div></section>
 
 <section class="section section--surface" id="brands"><div class="wrap">
@@ -32,20 +32,44 @@
 <section class="section section--dark" id="about"><div class="wrap split">
 <div><p class="eyebrow">About Vidrio</p><h2 class="h2">People-first. Built to grow.</h2></div>
 <div><p>Vidrio LLC is a connectivity sales company based in Las Vegas, Nevada. Our team sells fiber internet, TV and wireless from brands people already know, in markets across the country.</p>
-<p style="margin-top:16px">Vidrio Fiber is our home for fiber internet — part of the same Vidrio team you may already have met at your door.</p>
-<p style="margin-top:16px">Looking for a career instead? Vidrio is hiring sales reps. <a href="https://vidriosales.com/" style="color:#fff;border-bottom:1px solid rgba(255,255,255,.3)">See open roles at vidriosales.com →</a></p></div>
+<p style="margin-top:16px">Vidrio Fiber is our home for fiber internet — part of the same Vidrio team you may already have met at your door.</p></div>
 </div></section>
 
+<section class="section section--surface" id="speed"><div class="wrap">
+<p class="eyebrow">Speed test</p>
+<h2 class="h2">Test your current internet speed</h2>
+<p class="sub">Measures download, upload and ping in your browser, on the connection you’re using now.</p>
+<div class="speed">
+<div class="speed__metrics">
+<div class="speed__metric"><dt>Download</dt><dd id="sp-dl">—</dd><span class="unit">Mbps</span></div>
+<div class="speed__metric"><dt>Upload</dt><dd id="sp-ul">—</dd><span class="unit">Mbps</span></div>
+<div class="speed__metric"><dt>Ping</dt><dd id="sp-ping">—</dd><span class="unit">ms</span></div>
+</div>
+<div class="speed__controls"><button type="button" class="btn btn--dark" id="sp-start" disabled>Start test</button></div>
+<p class="speed__status" id="sp-status" aria-live="polite"></p>
+<div class="speed__share" id="sp-share" hidden>
+<label class="speed__share-label" for="sp-email">Email my results</label>
+<div class="speed__row">
+<input type="email" id="sp-email" name="speed-email" placeholder="you@example.com" autocomplete="email" inputmode="email">
+<a class="btn btn--dark" id="sp-mail" href="#">Email my results</a>
+<button type="button" class="btn btn--line" id="sp-copy">Copy results</button>
+</div>
+<p class="note">This opens your email app with the results. Your address stays on this device.</p>
+<p class="speed__msg" id="sp-mail-note" aria-live="polite"></p>
+</div>
+</div>
+<p class="note">Uses <a href="https://librespeed.org/">LibreSpeed</a>, an open-source speed test. We don’t send or store your results.</p>
+</div></section>
+<script src="speedtest.js"></script>
+<script src="speed-test-app.js"></script>
 <section class="section" id="contact"><div class="wrap split contact" style="color:var(--body)">
-<div><p class="eyebrow" style="color:var(--muted)">Contact</p><h2 class="h2">Questions about fiber internet?</h2><p class="sub">Email the Vidrio team at info@vidriosales.com and we’ll get back to you.</p></div>
+<div><p class="eyebrow" style="color:var(--muted)">Contact</p><h2 class="h2">Questions about fiber internet?</h2><p class="sub">Talk to a Vidrio rep at your door, or visit us at the office.</p></div>
 <div style="background:#141414;border-radius:8px;padding:32px"><dl style="margin-top:0">
-<div><dt>Email</dt><dd><a href="mailto:info@vidriosales.com">info@vidriosales.com</a></dd></div>
 <div><dt>Office</dt><dd>5725 S Valley View Blvd Ste 5<br>Las Vegas, NV 89118</dd></div></dl></div>
 </div></section>
 
 </main>
 <footer class="footer"><div class="wrap footer__in">
 <span>© 2026 Vidrio LLC. All rights reserved.</span>
-<span><a href="https://vidriosales.com/">vidriosales.com</a> · <a href="https://vidriosales.com/reps/">Rep Hub sign-in</a> · <a href="mailto:info@vidriosales.com">info@vidriosales.com</a></span>
 <p class="disc">Vidrio LLC is an independent sales company. This website is not an official site of AT&amp;T, Brightspeed, DIRECTV, Optimum or Fidium. All trademarks and logos are the property of their owners.</p>
 </div></footer></body></html>
